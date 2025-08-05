@@ -1,0 +1,23 @@
+Please create a functional web application for "AI Marketing Automation" with integrated PayPal payment functionality. The app should include the following:
+
+**Core Features and Pages:**
+1. **Homepage:** Briefly introduce the AI Marketing Automation service and its key benefits.
+2. **Features/Services Page:** Clearly display and describe all main features, such as automated campaign creation, audience segmentation, analytics dashboard, and AI-driven content recommendations.
+3. **Pricing Page:** List available subscription plans, each with a "Subscribe" or "Buy Now" button that initiates a PayPal payment flow.
+4. **Signup/Login:** Allow users to register and log in securely. After login, users access their dashboard.
+5. **User Dashboard:** Users can set up new marketing automation campaigns, view reports/analytics, and manage their account/subscription status.
+6. **Payment Integration:** Implement PayPal integration allowing users to purchase or subscribe to plans. After successful payment, unlock relevant features in their account.
+7. **Contact/Support Page:** Provide a way for users to contact support.
+
+**Design and Technical Requirements:**
+- Use a modern, clean, and professional design with a tech-focused color palette (such as blue, grey, and white).
+- Ensure fully responsive layout for desktop and mobile devices.
+- All forms (login, signup, campaign creation) must include input validation and error handling.
+- React-based implementation—organize components logically, manage state using React hooks or context where appropriate.
+- Maintain simple, clear navigation across the app.
+- Where applicable, use placeholder data or mockups for AI-driven features.
+- Ensure secure handling of user data, especially around authentication and payments.
+- Use standard PayPal integration methods suitable for React and web apps (e.g., PayPal JavaScript SDK or REST API).
+- Keep all content and interface elements in English.
+
+Please ensure that all modules are functionally connected and the site is visually cohesive throughout.
